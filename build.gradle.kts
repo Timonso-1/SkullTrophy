@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.5.0-Beta1"
+    kotlin("jvm") version "2.5.0"
     id("com.gradleup.shadow") version "9.6.1"
     id("xyz.jpenilla.run-paper") version "3.1.0"
 }
