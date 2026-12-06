@@ -19,6 +19,7 @@ jobs:
     secrets: inherit
     with:
       java-version: "25"
+      maven-publish: true
 
   automerge:
     needs: [ci]
